@@ -1,0 +1,15 @@
+/Users/palinaboczkowska/dotNet/FizzBuzz/bin/Debug/net6.0/FizzBuzz
+/Users/palinaboczkowska/dotNet/FizzBuzz/bin/Debug/net6.0/FizzBuzz.deps.json
+/Users/palinaboczkowska/dotNet/FizzBuzz/bin/Debug/net6.0/FizzBuzz.runtimeconfig.json
+/Users/palinaboczkowska/dotNet/FizzBuzz/bin/Debug/net6.0/FizzBuzz.dll
+/Users/palinaboczkowska/dotNet/FizzBuzz/bin/Debug/net6.0/FizzBuzz.pdb
+/Users/palinaboczkowska/dotNet/FizzBuzz/obj/Debug/net6.0/FizzBuzz.csproj.AssemblyReference.cache
+/Users/palinaboczkowska/dotNet/FizzBuzz/obj/Debug/net6.0/FizzBuzz.GeneratedMSBuildEditorConfig.editorconfig
+/Users/palinaboczkowska/dotNet/FizzBuzz/obj/Debug/net6.0/FizzBuzz.AssemblyInfoInputs.cache
+/Users/palinaboczkowska/dotNet/FizzBuzz/obj/Debug/net6.0/FizzBuzz.AssemblyInfo.cs
+/Users/palinaboczkowska/dotNet/FizzBuzz/obj/Debug/net6.0/FizzBuzz.csproj.CoreCompileInputs.cache
+/Users/palinaboczkowska/dotNet/FizzBuzz/obj/Debug/net6.0/FizzBuzz.dll
+/Users/palinaboczkowska/dotNet/FizzBuzz/obj/Debug/net6.0/refint/FizzBuzz.dll
+/Users/palinaboczkowska/dotNet/FizzBuzz/obj/Debug/net6.0/FizzBuzz.pdb
+/Users/palinaboczkowska/dotNet/FizzBuzz/obj/Debug/net6.0/FizzBuzz.genruntimeconfig.cache
+/Users/palinaboczkowska/dotNet/FizzBuzz/obj/Debug/net6.0/ref/FizzBuzz.dll
